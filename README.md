@@ -13,7 +13,7 @@ You get root access, so you can install software and configure the server the wa
 
 | Plan | vCPU | RAM | NVMe SSD | Bandwidth | Price per month (24-month term) |
 |---|---|---|---|---|---|
-| vStart | 2 | 4 GB | 50 GB | 4 TB |  |$5.25
+| vStart | 2 | 4 GB | 50 GB | 4 TB |  |$5.25|
 | vProfessional | 2 | 8 GB | 100 GB | 8 TB | $7.15 |
 | vPopular | 4 | 16 GB | 200 GB | 16 TB | $10.52 |
 | vStable | 8 | 32 GB | 400 GB | 32 TB | $22.09 |
